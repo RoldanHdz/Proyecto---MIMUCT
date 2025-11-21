@@ -1,0 +1,129 @@
+/*
+ * Estilos para la página del Escáner (escaner.blade.php)
+ * Incluye scrollbar, animaciones de entrada, pulso y salida.
+ */
+.video-responsive {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+}
+
+.video-responsive iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Estilos de Scrollbar */
+#piezaModalContent::-webkit-scrollbar {
+    width: 8px;
+}
+
+#piezaModalContent::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+#piezaModalContent::-webkit-scrollbar-thumb {
+    background-color: #facc15;
+}
+
+#piezaModalContent {
+    scrollbar-width: thin;
+    scrollbar-color: #facc15 rgba(0, 0, 0, 0.3);
+}
+
+/* Animaciones de Entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.delay-300 {
+    animation-delay: 300ms;
+}
+
+.delay-600 {
+    animation-delay: 600ms;
+}
+
+/* Animación de Pulso para botón */
+@keyframes pulse-once {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.7);
+    }
+
+    70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 10px rgba(234, 179, 8, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(234, 179, 8, 0);
+    }
+}
+
+.animate-pulse-once {
+    animation: pulse-once 1.2s ease-out forwards;
+}
+
+/* Animación de Salida del Modal */
+@keyframes slideOutDown {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(100vh) scale(0.9);
+    }
+}
+
+.slide-out-down {
+    animation: slideOutDown 0.6s ease-in forwards;
+}
+
+/* Fondo del Modal (Blur) */
+#modalBackground {
+    background-size: cover;
+    background-position: center;
+    filter: blur(16px) brightness(0.2);
+    transform: scale(1.1);
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    transition: all 500ms ease-out;
+}

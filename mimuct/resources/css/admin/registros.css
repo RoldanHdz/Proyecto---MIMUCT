@@ -1,0 +1,31 @@
+/*
+ * Estilos para la página de Registro de Visitas (index.blade.php)
+ */
+
+/* 1. Para el panel de filtro colapsable (JS) */
+.filter-panel {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, padding-top 0.5s ease;
+}
+
+.filter-panel.open {
+    max-height: 500px;
+    padding-top: 20px;
+
+}
+
+/* 2. Para la cabecera 'sticky' de la tabla */
+.table-scroll-container thead th {
+    position: sticky;
+    top: 0;
+    background-color: #F9FAFB;
+    color: #4B5563;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #E5E7EB;
+    z-index: 10;
+    padding: 0.75rem 1.5rem;
+}

@@ -1,0 +1,29 @@
+/*
+ * Estilos para la página de Atracciones (atracciones/index.blade.php)
+ * Incluye clases de aspecto (aspect-ratio) y transiciones del panel.
+ */
+
+/* Estilo para forzar el aspect ratio 16:9 (video/tarjetas anchas) */
+.aspect-video {
+    padding-bottom: 56.25%;
+}
+
+/* Estilo para forzar el aspect ratio 1:1 (cuadrado) */
+.aspect-square {
+    padding-bottom: 100%;
+}
+
+/* Transición suave para el panel de detalles */
+#atraccion-details-container {
+    transition: max-height 0.5s ease-in-out, opacity 0.3s ease-in-out, transform 0.5s ease-in-out;
+    max-height: 0px;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-1rem);
+}
+
+#atraccion-details-container.visible {
+    max-height: 1000px;
+    opacity: 1;
+    transform: translateY(0);
+}

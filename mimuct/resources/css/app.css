@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.dashboard-background {
+    background-image: url('/public/images/back_ernaga.png');
+    /* Ruta relativa desde la carpeta public */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: local;
+}

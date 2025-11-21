@@ -1,0 +1,25 @@
+/*
+ * Estilos para la página de Reportes
+ * Define la fuente 'Playfair Display' para los títulos de las gráficas.
+ */
+.font-display {
+    font-family: 'Playfair Display', serif;
+}
+
+/* * Estilos para la tabla de Procedencias 
+ * (Cabecera sticky y scroll) 
+ */
+.procedencias-table-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    max-height: 300px;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.375rem;
+}
+
+.procedencias-table-container thead th {
+    position: sticky;
+    top: 0;
+    background-color: #F9FAFB;
+    z-index: 1;
+}

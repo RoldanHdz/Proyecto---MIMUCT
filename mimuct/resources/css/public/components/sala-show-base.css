@@ -1,0 +1,7 @@
+/*
+ * Estilos COMPARTIDOS para el layout de Sala (Sticky Nav)
+ * Usado en salas/show.blade.php
+ */
+html {
+    scroll-padding-top: 100px;
+}
