@@ -13,6 +13,7 @@ class CleanStorage extends Command
      * @var string
      */
     protected $signature = 'storage:clean {--db : También refrescar la base de datos}';
+    //php artisan storage:clean <- comando para ejecutar eliminacion de archivos
 
     /**
      *

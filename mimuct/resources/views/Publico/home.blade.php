@@ -9,8 +9,8 @@
 @section('content')
 
     <div class="fixed inset-0 w-full h-full overflow-hidden bg-black -z-20">
-        <div class="home-background-slide absolute inset-0 w-full h-full transition-opacity duration-[3000ms] ease-in-out opacity-40"
-             style="background-image: url('{{ asset('images/backgrounds/bg1.jpg') }}'); background-size: cover; background-position: center;"></div>
+        <div class="home-background-slide absolute inset-0 w-full h-full transition-opacity duration-[3000ms] ease-in-out opacity-25"
+             style="background-image: url('{{ asset('images/backgrounds/bg1.jpg') }}'); background-size: cover; background-position: center;" ></div>
         <div class="home-background-slide absolute inset-0 w-full h-full transition-opacity duration-[3000ms] ease-in-out opacity-0"
              style="background-image: url('{{ asset('images/backgrounds/bg2.jpg') }}'); background-size: cover; background-position: center;"></div>
         <div class="home-background-slide absolute inset-0 w-full h-full transition-opacity duration-[3000ms] ease-in-out opacity-0"
@@ -122,7 +122,7 @@
             </div>
             @if($salas->count() > 3)
                 <div class="text-center mt-16">
-                    <a href="{{ route('public.salas.index') }}" class="inline-block bg-indigo-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-indigo-500 transition duration-300 shadow-lg hover:shadow-indigo-500/30">
+                    <a href="{{ route('public.salas.index') }}" class="inline-block bg-yellow-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-500 transition duration-300 shadow-lg hover:shadow-yellow-500/30">
                         Ver Todas las Salas
                     </a>
                 </div>

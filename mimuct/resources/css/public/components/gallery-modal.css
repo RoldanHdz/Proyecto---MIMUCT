@@ -16,7 +16,7 @@
 }
 
 #gallery-modal.visible #gallery-modal-backdrop {
-    opacity: 1;
+    opacity: 2;
 }
 
 #gallery-modal.visible #gallery-modal-container {

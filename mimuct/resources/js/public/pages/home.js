@@ -75,11 +75,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (slides.length > 1) {
         let currentSlide = 0;
         setInterval(() => {
-            slides[currentSlide].classList.remove('opacity-40');
+            slides[currentSlide].classList.remove('opacity-25');
             slides[currentSlide].classList.add('opacity-0');
             currentSlide = (currentSlide + 1) % slides.length;
             slides[currentSlide].classList.remove('opacity-0');
-            slides[currentSlide].classList.add('opacity-40');
+            slides[currentSlide].classList.add('opacity-25');
         }, 7000);
     }
 

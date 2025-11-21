@@ -38,7 +38,8 @@
                     @method($method)
                 @endif
 
-
+                {{ $slot }}
+                
                 {{-- Pie de Formulario con Botón de Guardar --}}
                 <div class="flex justify-end p-6 md:p-8 mt-6 border-t border-gray-200">
                     <button type="submit" class="inline-flex justify-center items-center py-3 px-8 border border-transparent shadow-xl text-lg font-bold rounded-lg text-white bg-yellow-500 hover:bg-yellow-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-yellow-400 transition duration-150 ease-in-out transform hover:scale-[1.02]">
