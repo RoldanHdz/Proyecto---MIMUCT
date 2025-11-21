@@ -1,6 +1,7 @@
 {{--
     Componente: Footer Público
-    Descripción: Muestra el pie de página con información de contacto, dirección, horario y enlaces a redes sociales.}}
+    Descripción: Muestra el pie de página con información de contacto, dirección, horario y enlaces a redes sociales.
+--}}
 
 <footer id="footer-visitanos" class="bg-black text-gray-400 flex-shrink-0 border-t border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-6 pt-6 pb-4">
