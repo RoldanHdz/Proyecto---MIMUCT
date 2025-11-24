@@ -26,7 +26,9 @@ export default defineConfig({
                 'resources/css/public/components/gallery-modal.css',
                 'resources/js/public/components/gallery-modal.js',
                 'resources/css/public/components/sala-show-base.css',
-                'resources/js/public/components/background-slideshow.js',
+                'resources/js/public/components/background-slidershow.js',
+                'resources/js/public/components/navigation.js',
+                'resources/js/public/components/footer.js',
 
                 'resources/js/public/pages/home.js',
                 'resources/js/public/pages/atracciones.js',
@@ -34,6 +36,7 @@ export default defineConfig({
                 'resources/js/public/pages/salas.js',
                 'resources/js/public/pages/sala-show.js',
                 'resources/css/public/escaner.css',
+                'resources/css/public/atracciones.css',
                 'resources/js/public/pages/escaner.js',
             ],
             refresh: true,

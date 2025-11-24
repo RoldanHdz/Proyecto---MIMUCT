@@ -33,7 +33,15 @@
 
 </div> 
 
+<x-public.beta-modal />
+
 @vite('resources/js/app.js')
+
+@vite('resources/js/public/components/navigation.js')
+
+@vite('resources/js/public/components/footer.js')
+
+
 @stack('scripts')
 
 </body>
